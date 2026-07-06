@@ -63,18 +63,15 @@ Open To     : Internships & Collaborations 🚀
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:C2E9FB,100:A1C4FD&height=3&width=100%" width="100%"/>
 
 ## 📊 GitHub Analytics
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ShreyaVarvaniya3108&show_icons=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyaVarvaniya3108&layout=compact" height="170"/>
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=ShreyaVarvaniya3108&show_icons=true&v=1" height="170"/>
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ShreyaVarvaniya3108&layout=compact&v=1" height="170"/>
 </p>
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ShreyaVarvaniya3108"/>
+  <img src="https://streak-stats.demolab.com?user=ShreyaVarvaniya3108&v=1"/>
 </p>
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ShreyaVarvaniya3108&theme=flat&no-frame=true"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=ShreyaVarvaniya3108&theme=flat&no-frame=true&v=1"/>
 </p>
 
 ## 📈 Contribution Activity

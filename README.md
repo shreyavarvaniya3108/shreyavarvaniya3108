@@ -89,7 +89,7 @@ Open To     : Internships & Collaborations 🚀
 <div align="center">
 
 <a href="https://linkedin.com/in/shreya-varvaniya-3108v" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?](https://www.linkedin.com/in/shreya-varvaniya-72a899392/)style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 &nbsp;
 <a href="mailto:shreyavarvaniya3108@gmail.com" target="_blank">

@@ -66,20 +66,21 @@ Open To     : Internships & Collaborations 🚀
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ShreyaVarvaniya3108&show_icons=true&theme=graywhite&hide_border=true&bg_color=FFFFFF&icon_color=4A6FA5&text_color=2D3142&title_color=4A6FA5" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyaVarvaniya3108&layout=compact&theme=graywhite&hide_border=true&bg_color=FFFFFF&icon_color=4A6FA5&text_color=2D3142&title_color=4A6FA5" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ShreyaVarvaniya3108&show_icons=true&theme=default&hide_border=true" />
 
-<br/><br/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyaVarvaniya3108&layout=compact&theme=default&hide_border=true" />
 
-<img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=ShreyaVarvaniya3108&theme=default&hide_border=true&background=FFFFFF&ring=4A6FA5&fire=4A6FA5&currStreakNum=2D3142&sideNums=2D3142&currStreakLabel=4A6FA5&sideLabels=2D3142&dates=8D99AE" />
+<br><br>
 
-<br/><br/>
+<img width="98%" src="https://streak-stats.demolab.com?user=ShreyaVarvaniya3108&theme=default&hide_border=true" />
 
-<img src="https://github-readme-trophies.vercel.app/?username=ShreyaVarvaniya3108&theme=light_blue&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" />
+<br><br>
+
+<img src="https://github-profile-trophy.vercel.app/?username=ShreyaVarvaniya3108&theme=flat&no-frame=true&no-bg=true&row=1&column=7" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C2E9FB,100:A1C4FD&height=3&width=100%" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=footer"/>
 
 ## 📈 Contribution Activity
 

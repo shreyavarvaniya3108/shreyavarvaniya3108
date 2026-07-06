@@ -85,23 +85,21 @@ Open To     : Internships & Collaborations 🚀
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:C2E9FB,100:A1C4FD&height=3&width=100%" width="100%"/>
 
 ## 🤝 Connect With Me
-
 <div align="center">
-
 <a href="https://linkedin.com/in/shreya-varvaniya-3108v" target="_blank">
-  <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?](https://www.linkedin.com/in/shreya-varvaniya-72a899392/)style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 &nbsp;
 <a href="mailto:shreyavarvaniya3108@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-
+&nbsp;
+<a href="https://www.linkedin.com/in/shreya-varvaniya-72a899392/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 </div>
-
 <br/>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C2E9FB,100:A1C4FD&height=120&section=footer" width="100%"/>
-
 <div align="center">
 <sub>⭐ Thanks for visiting — feel free to explore my repositories!</sub>
 </div>

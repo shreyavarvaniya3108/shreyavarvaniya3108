@@ -70,9 +70,9 @@ Open To     : Internships & Collaborations 🚀
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ShreyaVarvaniya3108&v=1"/>
 </p>
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=ShreyaVarvaniya3108&theme=flat&no-frame=true&v=1"/>
-</p>
+</p> -->
 
 ## 📈 Contribution Activity
 

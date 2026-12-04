@@ -22,7 +22,7 @@
 \`\`\`
 shreya@github ~ %
 ─────────────────────────────
-Name        : Shreya 
+Name        : Shreya Varvaniya
 Role        : MERN Stack Developer
 Status      : Student | Always Learning
 Stack       : React · Node.js · Express · MongoDB

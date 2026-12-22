@@ -1,4 +1,4 @@
-```markdown
+
 # 👩‍💻 Hi, I'm Shreya Varvaniya!
 
 <div align="center">

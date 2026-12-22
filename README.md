@@ -1,102 +1,161 @@
+# 👩‍💻 Hi, I'm Shreya Varvaniya!
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A1C4FD,50:C2E9FB,100:A1C4FD&height=230&section=header&text=Hi%20There!%20I'm%20Shreya%20👩‍💻&fontSize=38&fontColor=2D3142&animation=fadeIn&fontAlignY=36&desc=MERN%20Stack%20Developer%20%7C%20Building%20Scalable%20Web%20Solutions&descAlignY=56&descAlign=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A1C4FD,50:C2E9FB,100:A1C4FD&height=230&section=header&text=Shreya%20Varvaniya&fontSize=42&fontColor=2D3142&animation=fadeIn&fontAlignY=35&desc=MERN%20Stack%20Developer%20%7C%20Full%20Stack%20Web%20Developer&descAlignY=55&descSize=17" width="100%"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=2600&pause=800&color=4A6FA5&center=true&vCenter=true&width=650&height=50&lines=Welcome+to+my+GitHub+%F0%9F%91%8B;MERN+Stack+Developer;Crafting+Clean+%26+Scalable+Code;Currently+Mastering+Backend+Dev;Always+Learning+Something+New" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=23&duration=2500&pause=700&color=4A6FA5&center=true&vCenter=true&width=700&height=50&lines=MERN+Stack+Developer+%F0%9F%92%BB;Building+Modern+%26+Scalable+Web+Applications;Passionate+About+Full+Stack+Development;Turning+Ideas+Into+Digital+Solutions;Always+Learning.+Always+Growing.+%F0%9F%9A%80" />
 
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ShreyaVarvaniya3108&color=4a6fa5&style=for-the-badge&label=PROFILE+VIEWS)
-[![GitHub followers](https://img.shields.io/github/followers/ShreyaVarvaniya3108?label=FOLLOWERS&style=for-the-badge&color=4a6fa5)](https://github.com/ShreyaVarvaniya3108)
+[![GitHub followers](https://img.shields.io/github/followers/ShreyaVarvaniya3108?style=for-the-badge&color=4a6fa5&label=FOLLOWERS)](https://github.com/ShreyaVarvaniya3108)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C2E9FB,100:A1C4FD&height=3&width=100%" width="100%"/>
+---
 
 ## 🌸 About Me
 
-<table>
-<tr>
-<td width="55%" valign="top">
+<img align="right" alt="Coding" width="300" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"/>
 
-\`\`\`
-shreya@github ~ %
-─────────────────────────────
-Name        : Shreya Varvaniya
-Role        : MERN Stack Developer
-Status      : Student | Always Learning
-Stack       : React · Node.js · Express · MongoDB
-Focus       : Advanced Backend Development
-Editor      : VS Code
-Fuel        : Chai ☕ > Coffee
-Mission     : Build scalable, clean web apps
-Open To     : Internships & Collaborations 🚀
-\`\`\`
+Hello! I'm **Shreya Varvaniya**, a passionate MERN Stack Developer who loves transforming creative ideas into functional and user-friendly web applications.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&size=16&duration=3200&pause=900&color=2D3142&center=false&vCenter=true&width=480&height=70&lines=Student+%26+MERN+Stack+Developer+%F0%9F%92%BB;Turning+ideas+into+clean%2C+scalable+web+apps;Currently+leveling+up+my+backend+skills+%F0%9F%9A%80" alt="Bio Typing" />
+- 💻 Passionate about Full Stack Web Development.
+- 🚀 Building modern and responsive web applications.
+- 🌱 Continuously improving my backend development skills.
+- 🎨 Interested in clean UI/UX and intuitive user experiences.
+- 🧠 Enjoy solving problems and learning new technologies.
+- 🤝 Open to internships, collaborations and exciting opportunities.
+- ☕ Fueled by creativity and Chai!
 
-</td>
-<td width="45%" valign="top" align="center">
+**My Goal:** To become a skilled Full Stack Developer and build impactful digital products.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=2200&pause=700&color=2D3142&center=true&vCenter=true&width=400&height=240&lines=%F0%9F%8E%93+CS+Student;%F0%9F%92%BB+MERN+Stack+Developer;%F0%9F%8C%B1+Learning+Node.js+%26+Express;%E2%9A%A1+Loves+Clean+UI%2FUX;%F0%9F%9A%80+Open+to+Collaborations;%E2%98%95+Powered+by+Chai" alt="About Typing" />
+---
 
-</td>
-</tr>
-</table>
+## 🛠️ Technical Skills
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C2E9FB,100:A1C4FD&height=3&width=100%" width="100%"/>
+### 💻 Frontend Development
 
-## 🛠️ Tech Arsenal
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap" />
+</p>
+
+### ⚙️ Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### 🗄️ Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb" />
+</p>
+
+### 🔧 Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" />
+</p>
+
+---
+
+## 🏆 Achievements & Highlights
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,nextjs,tailwind,bootstrap,js,html,css,git,github,vscode,postman,figma&theme=light" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Frontend-React%20%7C%20Next.js%20%7C%20Tailwind-4A6FA5?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Backend-Node.js%20%7C%20Express.js-8D99AE?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Database-MongoDB-4A6FA5?style=for-the-badge" />
+| Achievement | Highlights |
+|:---|:---|
+| 💻 Development | Building Full Stack Web Applications |
+| 🚀 Technical Growth | Continuously exploring modern web technologies |
+| 🎨 UI/UX | Creating responsive and user-friendly interfaces |
+| 🌱 Learning | Improving backend and problem-solving skills |
+| 🤝 Collaboration | Interested in open-source and team projects |
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C2E9FB,100:A1C4FD&height=3&width=100%" width="100%"/>
+---
+
+## 🚀 Featured Projects
+
+I enjoy building projects that combine creativity, functionality and practical problem-solving.
+
+<!-- Replace these examples with your actual project details -->
+
+| Project | Description | Tech Stack |
+|:---|:---|:---|
+| 🌐 Project 1 | Add your best web development project here | React, Node.js |
+| 💻 Project 2 | Add another project and explain its main features | MERN Stack |
+| ⚡ Project 3 | Showcase a project that demonstrates your skills | JavaScript |
+
+---
+
+## 📚 Currently Learning & Exploring
+
+- Advanced Node.js and Express.js
+- REST API Development
+- Authentication and Authorization
+- Database Design and Optimization
+- Scalable Backend Architecture
+- Modern Full Stack Development
+
+---
 
 ## 📊 GitHub Analytics
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=ShreyaVarvaniya3108&show_icons=true&v=1" height="170"/>
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ShreyaVarvaniya3108&layout=compact&v=1" height="170"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ShreyaVarvaniya3108&v=1"/>
-</p>
-<!-- <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ShreyaVarvaniya3108&theme=flat&no-frame=true&v=1"/>
-</p> -->
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ShreyaVarvaniya3108&show_icons=true&theme=transparent&title_color=4A6FA5&icon_color=4A6FA5&text_color=2D3142&hide_border=true&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyaVarvaniya3108&layout=compact&theme=transparent&title_color=4A6FA5&text_color=2D3142&hide_border=true" />
+
+<br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=ShreyaVarvaniya3108&theme=transparent&hide_border=true&ring=4A6FA5&fire=4A6FA5&currStreakLabel=4A6FA5" />
+
+</div>
+
+---
 
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShreyaVarvaniya3108&theme=minimal&hide_border=true&bg_color=FFFFFF&color=4A6FA5&line=4A6FA5&point=2D3142" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShreyaVarvaniya3108&theme=minimal&hide_border=true&bg_color=FFFFFF&color=4A6FA5&line=4A6FA5&point=2D3142" width="100%"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C2E9FB,100:A1C4FD&height=3&width=100%" width="100%"/>
+---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect!
+
+I'm always excited to connect with developers, collaborate on projects and explore new opportunities.
+
 <div align="center">
-&nbsp;
-<a href="mailto:shreyavarvaniya3108@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+
+<a href="mailto:shreyavarvaniya3108@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-&nbsp;
-<a href="https://www.linkedin.com/in/shreya-varvaniya-72a899392/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+
+<a href="https://www.linkedin.com/in/shreya-varvaniya-72a899392/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
+<a href="https://github.com/ShreyaVarvaniya3108">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
 </div>
-<br/>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C2E9FB,100:A1C4FD&height=120&section=footer" width="100%"/>
+
+---
+
 <div align="center">
-<sub>⭐ Thanks for visiting — feel free to explore my repositories!</sub>
+
+### 💙 "Code. Create. Innovate. Repeat."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A1C4FD,100:C2E9FB&height=120&section=footer" width="100%"/>
+
+**Thanks for visiting my profile! Let's build something amazing together. 🚀**
+
 </div>

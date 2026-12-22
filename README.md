@@ -75,9 +75,11 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Node.js-Backend%20Development-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-REST%20APIs-black?style=for-the-badge&logo=express"/>
-<img src="https://img.shields.io/badge/MongoDB-Database%20Design-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-Backend%20Development-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
+
+<img src="https://img.shields.io/badge/Express.js-REST%20APIs-black?style=for-the-badge&logo=express" alt="Express.js"/>
+
+<img src="https://img.shields.io/badge/MongoDB-Database%20Design-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
 
 </div>
 
@@ -93,13 +95,7 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ShreyaVarvaniya3108&show_icons=true&theme=transparent&title_color=4A6FA5&icon_color=4A6FA5&text_color=2D3142&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyaVarvaniya3108&layout=compact&theme=transparent&title_color=4A6FA5&text_color=2D3142&hide_border=true" alt="Top Languages"/>
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=ShreyaVarvaniya3108&theme=transparent&hide_border=true&ring=4A6FA5&fire=4A6FA5&currStreakLabel=4A6FA5" alt="GitHub Streak"/>
+<img src="https://gitshine.com/card/ShreyaVarvaniya3108?theme=light" width="95%" alt="GitHub Statistics, Contributions, Streak and Languages"/>
 
 </div>
 
@@ -109,7 +105,7 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=ShreyaVarvaniya3108&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=2&column=4" width="95%" alt="GitHub Trophies"/>
+<img src="https://gitshine.com/trophy?username=ShreyaVarvaniya3108&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=2&column=4" width="95%" alt="GitHub Profile Trophies"/>
 
 </div>
 
@@ -119,7 +115,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShreyaVarvaniya3108&theme=minimal&hide_border=true&bg_color=FFFFFF&color=4A6FA5&line=4A6FA5&point=2D3142" width="100%" alt="Contribution Graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ShreyaVarvaniya3108&theme=github-light&hide_border=true&bg_color=FFFFFF&color=4A6FA5&line=4A6FA5&point=2D3142" width="100%" alt="GitHub Contribution Activity"/>
 
 </div>
 
@@ -141,35 +137,54 @@
 
 ---
 
-## 💡 Developer Inspiration
+## 👩🏻‍💻 A Little More About Me
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=algolia" width="85%" alt="Developer Quote"/>
+<table>
+<tr>
+<td align="center" width="50%">
 
-</div>
+### ✨ PROFILE
 
----
+<img src="https://img.shields.io/badge/NAME-Shreya%20Varvaniya-A1C4FD?style=for-the-badge" alt="Name"/>
 
-## 👩‍💻 A Little More About Me
+<br/><br/>
 
-<div align="center">
+<img src="https://img.shields.io/badge/ROLE-MERN%20Developer-C2E9FB?style=for-the-badge" alt="Role"/>
 
-```javascript
-const shreya = {
-    name: "Shreya Varvaniya",
-    role: "MERN Stack Developer",
-    frontend: ["HTML", "CSS", "JavaScript", "React", "Next.js"],
-    backend: ["Node.js", "Express.js"],
-    database: ["MongoDB"],
-    tools: ["Git", "GitHub", "VS Code", "Postman", "Figma"],
-    interests: ["Web Development", "UI/UX"],
-    mindset: "Never Stop Learning",
-    goal: "Build Impactful Digital Products"
-};
+<br/><br/>
 
-console.log("Let's build something amazing!");
-```
+<img src="https://img.shields.io/badge/STATUS-Always%20Learning-BAA5D5?style=for-the-badge" alt="Status"/>
+
+</td>
+<td align="center" width="50%">
+
+### 🚀 MY DEVELOPER WORLD
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=light" width="90%" alt="MERN Stack"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,nextjs&theme=light" width="90%" alt="Web Development"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+### 💙 MY MINDSET
+
+| 🌸 Passion | 🚀 Goal |
+|:---:|:---:|
+| Web Development | Build Amazing Projects |
+| Creative UI/UX | Learn New Technologies |
+| Problem Solving | Become a Better Developer |
+
+<br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=19&duration=2500&pause=800&color=4A6FA5&center=true&vCenter=true&width=600&height=45&lines=Code+with+Passion+%F0%9F%92%99;Create+with+Creativity+%E2%9C%A8;Keep+Learning+and+Growing+%F0%9F%9A%80" alt="Developer Mindset"/>
 
 </div>
 

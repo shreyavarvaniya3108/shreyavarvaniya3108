@@ -217,13 +217,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2500&pause=1000&color=4A6FA5&center=true&vCenter=true&width=850&height=55&lines=%E2%9C%A8+Every+Contribution+Tells+a+Story;%E2%AD%90+Keep+Shining%2C+Keep+Coding;%F0%9F%9A%80+Small+Steps%2C+Big+Dreams;%F0%9F%92%99+Code+Today%2C+Inspire+Tomorrow" alt="Contribution Animation"/>
-
-<br/><br/>
-
-### ✨ My Contributions in Motion
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=2200&pause=700&color=4A6FA5&center=true&vCenter=true&width=850&height=100&lines=%F0%9F%92%BB+Keep+Coding;%E2%9C%A8+Keep+Contributing;%F0%9F%9A%80+Keep+Growing;%F0%9F%92%99+Every+Commit+Matters" alt="Animated Contribution Message"/>
+<img src="https://raw.githubusercontent.com/Dhruvanand24/space/main/ezgif-2-7484017860.gif" width="100%" alt="Flying Stars and Shooting Meteors Animation"/>
 
 <br/><br/>
 

@@ -211,17 +211,37 @@
 
 </div>
 
-## 📈 Contribution Activity
+---
+
+## 🌟 Contribution Activity
 
 <div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&duration=2500&pause=1000&color=4A6FA5&center=true&vCenter=true&width=800&height=50&lines=Every+Contribution+Tells+a+Story+%E2%9C%A8;Small+Steps%2C+Big+Dreams+%F0%9F%9A%80;Keep+Coding%2C+Keep+Growing+%F0%9F%92%99;Let+Your+Code+Shine+Like+Stars+%E2%AD%90" alt="Contribution Quotes"/>
+
+<br/><br/>
+
+### ✨ My Contributions in Motion
 
 <img src="https://raw.githubusercontent.com/ShreyaVarvaniya3108/ShreyaVarvaniya3108/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub Contribution Snake"/>
 
 <br/><br/>
 
+### ⭐ My GitHub Contribution Journey
+
 <img src="https://ghchart.rshah.org/4A6FA5/ShreyaVarvaniya3108" width="100%" alt="GitHub Contribution Graph"/>
 
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShreyaVarvaniya3108&bg_color=ffffff&color=4A6FA5&line=7B9ACC&point=E8A4B8&area=true&hide_border=true&custom_title=My%20Coding%20Activity" width="100%" alt="GitHub Activity Graph"/>
+
+<br/>
+
+**⭐ Every commit is a step forward. Every line of code is progress!**
+
 </div>
+
+---
 
 ## 💌 Let's Connect & Collaborate!
 

@@ -114,13 +114,13 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ShreyaVarvaniya3108&show_icons=true&theme=transparent&title_color=4A6FA5&icon_color=4A6FA5&text_color=2D3142&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
+<img src="https://github-readme-stats.vercel.app/api?username=ShreyaVarvaniya3108&show_icons=true&theme=default&title_color=4A6FA5&icon_color=4A6FA5&text_color=2D3142&bg_color=ffffff&hide_border=true&rank_icon=github" height="180" alt="GitHub Statistics"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyaVarvaniya3108&layout=compact&theme=transparent&title_color=4A6FA5&text_color=2D3142&hide_border=true" alt="Top Languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyaVarvaniya3108&layout=compact&theme=default&title_color=4A6FA5&text_color=2D3142&bg_color=ffffff&hide_border=true" height="180" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=ShreyaVarvaniya3108&theme=transparent&hide_border=true&ring=4A6FA5&fire=4A6FA5&currStreakLabel=4A6FA5" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com/?user=ShreyaVarvaniya3108&theme=default&hide_border=true&ring=4A6FA5&fire=4A6FA5&currStreakLabel=4A6FA5" width="70%" alt="GitHub Streak"/>
 
 </div>
 
@@ -218,25 +218,25 @@
 
 <div align="center">
 
-### ✨ Flying Stars & Shooting Meteors
+### 📅 My GitHub Contribution Calendar
 
-<img src="https://raw.githubusercontent.com/Dhruvanand24/space/main/ezgif-2-7484017860.gif" width="100%" alt="Animated Flying Stars and Shooting Meteors"/>
-
-<br/><br/>
-
-### ⭐ My GitHub Contribution Journey
-
-<img src="https://ghchart.rshah.org/4A6FA5/ShreyaVarvaniya3108" width="100%" alt="GitHub Contribution Graph"/>
+<img src="https://ghchart.rshah.org/4A6FA5/ShreyaVarvaniya3108" width="100%" alt="GitHub Contribution Calendar"/>
 
 <br/><br/>
 
-### 🚀 My Coding Activity
+### 📈 My GitHub Activity Graph
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShreyaVarvaniya3108&bg_color=ffffff&color=4A6FA5&line=7B9ACC&point=E8A4B8&area=true&hide_border=true&custom_title=My%20Coding%20Activity" width="100%" alt="GitHub Activity Graph"/>
 
-<br/>
+<br/><br/>
 
-**⭐ Every commit is a step forward. Every line of code is progress!**
+### 🏅 GitHub Achievements
+
+<img src="https://github-profile-trophy.vercel.app/?username=ShreyaVarvaniya3108&theme=flat&no-frame=true&no-bg=true&margin-w=10&column=6" width="100%" alt="GitHub Trophies"/>
+
+<br/><br/>
+
+**💙 Every commit is a step forward. Every line of code is progress!**
 
 </div>
 

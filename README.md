@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A1C4FD,50:C2E9FB,100:A1C4FD&height=230&section=header&text=Shreya%20Varvaniya&fontSize=42&fontColor=2D3142&animation=fadeIn&fontAlignY=35&desc=MERN%20Stack%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=55&descSize=17" width="100%" alt="Shreya Profile Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A1C4FD,50:C2E9FB,100:A1C4FD&height=230&section=header&text=Shreya%20Varvaniya&fontSize=42&fontColor=2D3142&animation=fadeIn&fontAlignY=35&desc=MERN%20Stack%20Developer%20%7C%20Full%20Stack%20Web%20Developer&descAlignY=55&descSize=17" width="100%" alt="Profile Banner"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=23&duration=2500&pause=700&color=4A6FA5&center=true&vCenter=true&width=700&height=50&lines=MERN+Stack+Developer+%F0%9F%92%BB;Building+Modern+Web+Applications;Creative+Frontend+Developer;Learning+Backend+Development;Always+Learning+%F0%9F%9A%80" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=23&duration=2500&pause=700&color=4A6FA5&center=true&vCenter=true&width=700&height=50&lines=MERN+Stack+Developer+%F0%9F%92%BB;Building+Modern+Web+Applications;Passionate+About+Full+Stack+Development;Turning+Ideas+Into+Digital+Solutions;Always+Learning+%F0%9F%9A%80" alt="Typing Animation"/>
 
 <br/>
 
@@ -16,7 +16,7 @@
 
 ## 🌸 About Me
 
-<img align="right" alt="Girl Coding on Laptop" width="340" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/231375ce-58a3-4c3b-85c8-44ea51d1318f"/>
+<img align="right" alt="Coding on Laptop" width="300" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"/>
 
 - 👋 Hi, I'm **Shreya Varvaniya**.
 - 👩‍🎓 Student & MERN Stack Developer.
@@ -25,7 +25,7 @@
 - 🎨 Love creating clean and attractive UI/UX.
 - 🚀 Interested in building real-world projects.
 - 🤝 Open to internships and collaborations.
-- ☕ Chai lover!
+- ☕ Chai lover — chai over coffee!
 
 <br clear="right"/>
 
@@ -49,27 +49,43 @@
 
 ### 🔧 Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=light" alt="Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=light" alt="Development Tools"/>
 
 </div>
 
 ---
 
-## 🚀 What I'm Working On
+## 🏆 Achievements & Highlights
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Frontend-React%20%7C%20Next.js-4A6FA5?style=for-the-badge&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/Backend-Node.js%20%7C%20Express-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/Database-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+| Area | Highlights |
+|:---|:---|
+| 💻 Development | Building Full Stack Applications |
+| 🚀 Technical Growth | Exploring Modern Technologies |
+| 🎨 UI/UX | Creating Responsive Interfaces |
+| 🌱 Learning | Improving Backend Skills |
+| 🤝 Collaboration | Interested in Open Source |
 
 </div>
 
-- Building responsive web applications.
-- Learning REST API development.
-- Exploring authentication and authorization.
-- Improving database design.
-- Practicing clean and maintainable code.
+---
+
+## 📚 Currently Learning
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Node.js-Backend%20Development-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-REST%20APIs-black?style=for-the-badge&logo=express"/>
+<img src="https://img.shields.io/badge/MongoDB-Database%20Design-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+
+</div>
+
+- Advanced Node.js and Express.js
+- REST API Development
+- Authentication and Authorization
+- Database Design
+- Backend Architecture
 
 ---
 
@@ -89,7 +105,7 @@
 
 ---
 
-## 🏆 GitHub Trophies
+## 🏆 GitHub Profile Trophies
 
 <div align="center">
 
@@ -109,7 +125,33 @@
 
 ---
 
-## 💡 A Little More About Me
+## 🌟 Developer Badges
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Passion-Full%20Stack%20Development-4A6FA5?style=for-the-badge&logo=code" alt="Full Stack Badge"/>
+
+<img src="https://img.shields.io/badge/Focus-MERN%20Stack-C2E9FB?style=for-the-badge&logo=react&logoColor=black" alt="MERN Badge"/>
+
+<img src="https://img.shields.io/badge/Mindset-Continuous%20Learning-BAA5D5?style=for-the-badge&logo=bookstack" alt="Learning Badge"/>
+
+<img src="https://img.shields.io/badge/Goal-Build%20Amazing%20Projects-F4A7BB?style=for-the-badge&logo=rocket" alt="Goal Badge"/>
+
+</div>
+
+---
+
+## 💡 Developer Inspiration
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=algolia" width="85%" alt="Developer Quote"/>
+
+</div>
+
+---
+
+## 👩‍💻 A Little More About Me
 
 <div align="center">
 
@@ -121,9 +163,9 @@ const shreya = {
     backend: ["Node.js", "Express.js"],
     database: ["MongoDB"],
     tools: ["Git", "GitHub", "VS Code", "Postman", "Figma"],
-    passion: "Building Web Applications",
+    interests: ["Web Development", "UI/UX"],
     mindset: "Never Stop Learning",
-    goal: "Build Amazing Digital Products"
+    goal: "Build Impactful Digital Products"
 };
 
 console.log("Let's build something amazing!");
@@ -136,6 +178,10 @@ console.log("Let's build something amazing!");
 ## 🤝 Connect With Me
 
 <div align="center">
+
+I'm always excited to connect with developers, collaborate on projects and explore new opportunities!
+
+<br/><br/>
 
 <a href="mailto:shreyavarvaniya3108@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
@@ -159,8 +205,8 @@ console.log("Let's build something amazing!");
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A1C4FD,100:C2E9FB&height=120&section=footer" width="100%" alt="Footer Banner"/>
 
-**Thanks for visiting my profile! 🚀**
+**Thanks for visiting my profile — Let's build something amazing together! 🚀**
 
-⭐ Keep Learning | Keep Building | Keep Growing
+⭐ Don't forget to explore my repositories!
 
 </div>

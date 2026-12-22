@@ -253,9 +253,7 @@
 
 \<br/>\<br/>
 
-\<table width="85%">
-\<tr>
-\<td align="center" width="50%" valign="middle">
+\<table width="85%"> \<tr> \<td align="center" width="50%" valign="middle">
 
 \<img src="[https://img.icons8.com/fluency/96/mail.png](https://img.icons8.com/fluency/96/mail.png)" width="55" alt="Email Icon"/>
 
@@ -277,9 +275,13 @@
 
 \<p>Let's build our network\</p>
 
-\<a href="[https://www.linkedin.com/in/shreya-varvaniya-72a899392/](https://www.linkedin.com/in/shreya-varvaniya-72a899392/)"> \<img src="[https://img.shields.io/badge/LETS%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LETS%20CONNECT-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a>
+\<a href="[https://www.linkedin.com/in/shreya-varvaniya-72a899392/](https://www.linkedin.com/in/shreya-varvaniya-72a899392/)">
+\<img src="[https://img.shields.io/badge/LETS%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LETS%20CONNECT-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+\</a>
 
-\</td> \</tr> \</table>
+\</td>
+\</tr>
+\</table>
 
 \<br/>\<br/>
 

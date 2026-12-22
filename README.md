@@ -45,11 +45,27 @@
 
 ### 🗄️ Database
 
-<img src="https://skillicons.dev/icons?i=mongodb&theme=light" alt="Database Skills"/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=light" alt="MongoDB and MySQL"/>
 
-### 🔧 Tools & Platforms
+### 🔧 Development Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=light" alt="Development Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,pycharm&theme=light" alt="Development Tools"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Google%20Antigravity-IDE%20%26%20AI%20Coding-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity"/>
+
+<img src="https://img.shields.io/badge/OpenCode-AI%20Coding%20Agent-24292F?style=for-the-badge" alt="OpenCode"/>
+
+<img src="https://img.shields.io/badge/XAMPP-Local%20Development-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP"/>
+
+### 🤖 AI Tools
+
+<img src="https://img.shields.io/badge/ChatGPT-AI%20Assistant-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
+
+<img src="https://img.shields.io/badge/Gemini-AI%20Assistant-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+
+<img src="https://img.shields.io/badge/GitHub%20Copilot-AI%20Coding%20Assistant-181717?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot"/>
 
 </div>
 
@@ -59,13 +75,13 @@
 
 <div align="center">
 
-| Area | Highlights |
-|:---|:---|
+| ✨ Area | 🚀 My Journey |
+|:---:|:---|
 | 💻 Development | Building Full Stack Applications |
-| 🚀 Technical Growth | Exploring Modern Technologies |
-| 🎨 UI/UX | Creating Responsive Interfaces |
-| 🌱 Learning | Improving Backend Skills |
-| 🤝 Collaboration | Interested in Open Source |
+| 🎨 UI/UX | Creating Clean & Responsive Interfaces |
+| ⚙️ Backend | Exploring APIs and Server-side Development |
+| 🤖 AI | Exploring AI-powered Development Tools |
+| 🌱 Growth | Learning Something New Every Day |
 
 </div>
 
@@ -81,12 +97,14 @@
 
 <img src="https://img.shields.io/badge/MongoDB-Database%20Design-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
 
+<img src="https://img.shields.io/badge/MySQL-Database%20Management-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+
 </div>
 
 - Advanced Node.js and Express.js
 - REST API Development
 - Authentication and Authorization
-- Database Design
+- MongoDB and MySQL
 - Backend Architecture
 
 ---
@@ -95,17 +113,90 @@
 
 <div align="center">
 
-<img src="https://gitshine.com/card/ShreyaVarvaniya3108?theme=light" width="95%" alt="GitHub Statistics, Contributions, Streak and Languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=ShreyaVarvaniya3108&show_icons=true&theme=transparent&title_color=4A6FA5&icon_color=4A6FA5&text_color=2D3142&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyaVarvaniya3108&layout=compact&theme=transparent&title_color=4A6FA5&text_color=2D3142&hide_border=true" alt="Top Languages"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=ShreyaVarvaniya3108&theme=transparent&hide_border=true&ring=4A6FA5&fire=4A6FA5&currStreakLabel=4A6FA5" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-## 🏆 GitHub Profile Trophies
+## ✨ My Developer Journey
 
 <div align="center">
 
-<img src="https://gitshine.com/trophy?username=ShreyaVarvaniya3108&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=2&column=4" width="95%" alt="GitHub Profile Trophies"/>
+<table>
+<tr>
+<td align="center" width="50%">
+
+<img src="https://img.shields.io/badge/01-FRONTEND%20DEVELOPER-A1C4FD?style=for-the-badge" alt="Frontend"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs&theme=light" alt="Frontend Stack"/>
+
+<br/>
+
+**Designing beautiful web experiences**
+
+</td>
+<td align="center" width="50%">
+
+<img src="https://img.shields.io/badge/02-BACKEND%20DEVELOPER-C2E9FB?style=for-the-badge" alt="Backend"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=light" alt="Backend Stack"/>
+
+<br/>
+
+**Building powerful web applications**
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+<img src="https://img.shields.io/badge/03-TOOLS%20%26%20TECH-BAA5D5?style=for-the-badge" alt="Tools"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,figma&theme=light" alt="Tools Stack"/>
+
+<br/>
+
+**Creating with the right tools**
+
+</td>
+<td align="center" width="50%">
+
+<img src="https://img.shields.io/badge/04-AI%20EXPLORER-F4A7BB?style=for-the-badge" alt="AI Explorer"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/ChatGPT-AI-10A37F?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT"/>
+
+<img src="https://img.shields.io/badge/Gemini-AI-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
+
+<img src="https://img.shields.io/badge/Copilot-AI-181717?style=flat-square&logo=githubcopilot&logoColor=white" alt="Copilot"/>
+
+<br/><br/>
+
+**Exploring smarter ways to code**
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+### 💙 MY DEVELOPER PHILOSOPHY
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=20&duration=2500&pause=800&color=4A6FA5&center=true&vCenter=true&width=650&height=50&lines=Dream+Big+%E2%9C%A8;Code+with+Passion+%F0%9F%92%BB;Create+with+Creativity+%F0%9F%8E%A8;Never+Stop+Learning+%F0%9F%9A%80" alt="Developer Philosophy"/>
 
 </div>
 
@@ -116,75 +207,6 @@
 <div align="center">
 
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ShreyaVarvaniya3108&theme=github-light&hide_border=true&bg_color=FFFFFF&color=4A6FA5&line=4A6FA5&point=2D3142" width="100%" alt="GitHub Contribution Activity"/>
-
-</div>
-
----
-
-## 🌟 Developer Badges
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Passion-Full%20Stack%20Development-4A6FA5?style=for-the-badge&logo=code" alt="Full Stack Badge"/>
-
-<img src="https://img.shields.io/badge/Focus-MERN%20Stack-C2E9FB?style=for-the-badge&logo=react&logoColor=black" alt="MERN Badge"/>
-
-<img src="https://img.shields.io/badge/Mindset-Continuous%20Learning-BAA5D5?style=for-the-badge&logo=bookstack" alt="Learning Badge"/>
-
-<img src="https://img.shields.io/badge/Goal-Build%20Amazing%20Projects-F4A7BB?style=for-the-badge&logo=rocket" alt="Goal Badge"/>
-
-</div>
-
----
-
-## 👩🏻‍💻 A Little More About Me
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="50%">
-
-### ✨ PROFILE
-
-<img src="https://img.shields.io/badge/NAME-Shreya%20Varvaniya-A1C4FD?style=for-the-badge" alt="Name"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/ROLE-MERN%20Developer-C2E9FB?style=for-the-badge" alt="Role"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/STATUS-Always%20Learning-BAA5D5?style=for-the-badge" alt="Status"/>
-
-</td>
-<td align="center" width="50%">
-
-### 🚀 MY DEVELOPER WORLD
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=light" width="90%" alt="MERN Stack"/>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,nextjs&theme=light" width="90%" alt="Web Development"/>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-### 💙 MY MINDSET
-
-| 🌸 Passion | 🚀 Goal |
-|:---:|:---:|
-| Web Development | Build Amazing Projects |
-| Creative UI/UX | Learn New Technologies |
-| Problem Solving | Become a Better Developer |
-
-<br/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=19&duration=2500&pause=800&color=4A6FA5&center=true&vCenter=true&width=600&height=45&lines=Code+with+Passion+%F0%9F%92%99;Create+with+Creativity+%E2%9C%A8;Keep+Learning+and+Growing+%F0%9F%9A%80" alt="Developer Mindset"/>
 
 </div>
 

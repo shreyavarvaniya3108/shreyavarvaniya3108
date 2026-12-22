@@ -223,7 +223,7 @@
 
 ### ✨ My Contributions in Motion
 
-<img src="https://raw.githubusercontent.com/ShreyaVarvaniya3108/ShreyaVarvaniya3108/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub Contribution Snake"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=2200&pause=700&color=4A6FA5&center=true&vCenter=true&width=850&height=100&lines=%F0%9F%92%BB+Keep+Coding;%E2%9C%A8+Keep+Contributing;%F0%9F%9A%80+Keep+Growing;%F0%9F%92%99+Every+Commit+Matters" alt="Animated Contribution Message"/>
 
 <br/><br/>
 

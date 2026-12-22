@@ -1,3 +1,4 @@
+```markdown
 # 👩‍💻 Hi, I'm Shreya Varvaniya!
 
 <div align="center">
@@ -214,33 +215,49 @@
 
 ## 💌 Let's Connect & Collaborate!
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=20&duration=2500&pause=800&color=4A6FA5&center=true&vCenter=true&width=650&height=45&lines=Have+an+Idea%3F+Let](https://readme-typing-svg.herokuapp.com?font=Poppins\&weight=600\&size=20\&duration=2500\&pause=800\&color=4A6FA5\&center=true\&vCenter=true\&width=650\&height=45\&lines=Have+an+Idea%3F+Let)'s+Build+It+Together!+%F0%9F%9A%80;Always+Open+to+Learning+%26+Collaboration+%F0%9F%92%99;Let's+Create+Something+Amazing!+%E2%9C%A8" alt="Connect Animation"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=20&duration=2500&pause=800&color=4A6FA5&center=true&vCenter=true&width=650&height=45&lines=Have+an+Idea%3F+Let's+Build+It+Together!+%F0%9F%9A%80;Always+Open+to+Learning+%26+Collaboration+%F0%9F%92%99;Let's+Create+Something+Amazing!+%E2%9C%A8" alt="Connect Animation"/>
 
-\<br/>
+<br/>
 
 **I'm always happy to connect with developers, exchange ideas, collaborate on projects and explore exciting opportunities!**
 
-\<br/>\<br/>
+<br/><br/>
 
-\<a href="mailto\:shreyavarvaniya3108\@gmail.com"> \<img src="[https://img.shields.io/badge/✉%20EMAIL%20ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335](https://img.shields.io/badge/✉%20EMAIL%20ME-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white\&labelColor=EA4335)" height="45" alt="Email Shreya"/> \</a>
+<a href="mailto:shreyavarvaniya3108@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL%20ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="45" alt="Email Shreya"/>
+</a>
 
-\<a href="[https://www.linkedin.com/in/shreya-varvaniya-72a899392/](https://www.linkedin.com/in/shreya-varvaniya-72a899392/)"> \<img src="[https://img.shields.io/badge/CONNECT%20ON-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/CONNECT%20ON-LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" height="45" alt="LinkedIn Profile"/> \</a>
+<a href="https://www.linkedin.com/in/shreya-varvaniya-72a899392/">
+<img src="https://img.shields.io/badge/CONNECT%20ON-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="45" alt="LinkedIn Profile"/>
+</a>
 
-\<a href="[https://github.com/ShreyaVarvaniya3108](https://github.com/ShreyaVarvaniya3108)"> \<img src="[https://img.shields.io/badge/EXPLORE%20MY-GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20MY-GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" height="45" alt="GitHub Profile"/> \</a>
+<a href="https://github.com/ShreyaVarvaniya3108">
+<img src="https://img.shields.io/badge/EXPLORE%20MY-GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" height="45" alt="GitHub Profile"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://img.shields.io/badge/💙%20Let](https://img.shields.io/badge/💙%20Let)'s%20Grow%20Together-4A6FA5?style=for-the-badge" alt="Let's Grow Together"/>
+<img src="https://img.shields.io/badge/💙%20Let's%20Grow%20Together-4A6FA5?style=for-the-badge" alt="Let's Grow Together"/>
 
-\<br/>\<br/>
+<br/><br/>
 
 *Thanks for visiting my profile. Hope to connect with you soon! 🌸*
 
-\</div>
+</div>
 
+---
+
+<div align="center">
+
+### 💙 Code. Create. Innovate. Repeat.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A1C4FD,100:C2E9FB&height=120&section=footer" width="100%" alt="Footer Banner"/>
+
+**Thanks for visiting my profile — Let's build something amazing together! 🚀**
 
 ⭐ Don't forget to explore my repositories!
 
 </div>
+```

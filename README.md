@@ -224,17 +224,16 @@
 
 <br/><br/>
 
+
 ### 📈 My GitHub Activity Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShreyaVarvaniya3108&bg_color=ffffff&color=4A6FA5&line=7B9ACC&point=E8A4B8&area=true&hide_border=true&custom_title=My%20Coding%20Activity" width="100%" alt="GitHub Activity Graph"/>
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ShreyaVarvaniya3108&bg_color=ffffff&color=4A6FA5&line=7B9ACC&point=E8A4B8&area=true&hide_border=true&custom_title=My%20Coding%20Activity)
 
-<br/><br/>
 
 ### 🏅 GitHub Achievements
 
-<img src="https://github-profile-trophy.vercel.app/?username=ShreyaVarvaniya3108&theme=flat&no-frame=true&no-bg=true&margin-w=10&column=6" width="100%" alt="GitHub Trophies"/>
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=ShreyaVarvaniya3108&theme=flat&no-frame=true&no-bg=true&margin-w=10&column=6)
 
-<br/><br/>
 
 **💙 Every commit is a step forward. Every line of code is progress!**
 

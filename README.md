@@ -211,17 +211,17 @@
 
 </div>
 
----
-
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/4A6FA5/ShreyaVarvaniya3108" width="100%" alt="Shreya's GitHub Contribution Graph"/>
+<img src="https://raw.githubusercontent.com/ShreyaVarvaniya3108/ShreyaVarvaniya3108/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub Contribution Snake"/>
+
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/4A6FA5/ShreyaVarvaniya3108" width="100%" alt="GitHub Contribution Graph"/>
 
 </div>
-
----
 
 ## 💌 Let's Connect & Collaborate!
 

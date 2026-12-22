@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A1C4FD,50:C2E9FB,100:A1C4FD&height=230&section=header&text=Shreya%20Varvaniya&fontSize=42&fontColor=2D3142&animation=fadeIn&fontAlignY=35&desc=MERN%20Stack%20Developer%20%7C%20Full%20Stack%20Web%20Developer&descAlignY=55&descSize=17" width="100%" alt="Profile Banner"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=23&duration=2500&pause=700&color=4A6FA5&center=true&vCenter=true&width=700&height=50&lines=MERN+Stack+Developer+%F0%9F%92%BB;Building+Modern+Web+Applications;Passionate+About+Full+Stack+Development;Turning+Ideas+Into+Digital+Solutions;Always+Learning+%F0%9F%9A%80" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=23&duration=2500&pause=700&color=4A6FA5&center=true&vCenter=true&width=700&height=55&lines=MERN+Stack+Developer+%F0%9F%92%BB;Building+Modern+Web+Applications;Passionate+About+Full+Stack+Development;Turning+Ideas+Into+Digital+Solutions;Always+Learning+%F0%9F%9A%80" alt="Typing Animation"/>
 
 <br/>
 
@@ -45,7 +45,7 @@
 
 ### 🗄️ Database
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=light" alt="Database Skills"/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=light" alt="MongoDB and MySQL"/>
 
 ### 🔧 Development Tools & Platforms
 
@@ -133,11 +133,11 @@
 <tr>
 <td align="center" width="50%" valign="middle">
 
-<img src="https://img.shields.io/badge/01-FRONTEND%20DEVELOPER-A1C4FD?style=for-the-badge" alt="Frontend Developer"/>
+### 01 · FRONTEND DEVELOPER
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs&theme=light" alt="Frontend Stack"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap&theme=light" alt="Frontend Stack"/>
 
 <br/><br/>
 
@@ -147,7 +147,7 @@
 
 <td align="center" width="50%" valign="middle">
 
-<img src="https://img.shields.io/badge/02-BACKEND%20DEVELOPER-C2E9FB?style=for-the-badge" alt="Backend Developer"/>
+### 02 · BACKEND DEVELOPER
 
 <br/><br/>
 
@@ -163,15 +163,15 @@
 <tr>
 <td align="center" width="50%" valign="middle">
 
-<img src="https://img.shields.io/badge/03-TOOLS%20%26%20TECH-BAA5D5?style=for-the-badge" alt="Tools and Technology"/>
+### 03 · DEVELOPMENT TOOLS
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,pycharm&theme=light" alt="Tools Stack"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,pycharm&theme=light" alt="Development Tools"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" alt="Antigravity"/>
+<img src="https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Antigravity"/>
 
 <img src="https://img.shields.io/badge/OpenCode-24292F?style=flat-square&logo=gnometerminal&logoColor=white" alt="OpenCode"/>
 
@@ -185,7 +185,7 @@
 
 <td align="center" width="50%" valign="middle">
 
-<img src="https://img.shields.io/badge/04-AI%20EXPLORER-F4A7BB?style=for-the-badge" alt="AI Explorer"/>
+### 04 · AI EXPLORER
 
 <br/><br/>
 
@@ -195,7 +195,7 @@
 
 <img src="https://img.shields.io/badge/GitHub%20Copilot-181717?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot"/>
 
-<br/><br/>
+<br/><br/><br/>
 
 **Exploring smarter ways to code**
 
@@ -207,7 +207,7 @@
 
 ### 💙 MY DEVELOPER PHILOSOPHY
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=20&duration=2500&pause=800&color=4A6FA5&center=true&vCenter=true&width=650&height=50&lines=Dream+Big+%E2%9C%A8;Code+with+Passion+%F0%9F%92%BB;Create+with+Creativity+%F0%9F%8E%A8;Never+Stop+Learning+%F0%9F%9A%80" alt="Developer Philosophy"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=20&duration=2500&pause=1000&color=4A6FA5&center=true&vCenter=true&width=800&height=65&lines=Dream+Big+%E2%9C%A8;Code+with+Passion+%F0%9F%92%BB;Create+with+Creativity+%F0%9F%8E%A8;Never+Stop+Learning+%F0%9F%9A%80" alt="Developer Philosophy"/>
 
 </div>
 
@@ -217,7 +217,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShreyaVarvaniya3108&theme=github-light&hide_border=true&bg_color=FFFFFF&color=4A6FA5&line=4A6FA5&point=2D3142" width="100%" alt="GitHub Contribution Activity"/>
+<img src="https://ghchart.rshah.org/4A6FA5/ShreyaVarvaniya3108" width="100%" alt="Shreya's GitHub Contribution Graph"/>
 
 </div>
 
@@ -227,7 +227,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=20&duration=2500&pause=800&color=4A6FA5&center=true&vCenter=true&width=650&height=45&lines=Have+an+Idea%3F+Let's+Build+It+Together!+%F0%9F%9A%80;Always+Open+to+Learning+%26+Collaboration+%F0%9F%92%99;Let's+Create+Something+Amazing!+%E2%9C%A8" alt="Connect Animation"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=20&duration=2500&pause=1000&color=4A6FA5&center=true&vCenter=true&width=800&height=65&lines=Have+an+Idea%3F+Let's+Build+It+Together!+%F0%9F%9A%80;Always+Open+to+Learning+%26+Collaboration+%F0%9F%92%99;Let's+Create+Something+Amazing!+%E2%9C%A8" alt="Connect Animation"/>
 
 <br/>
 
@@ -241,7 +241,7 @@
 
 <img src="https://img.icons8.com/fluency/96/mail.png" width="55" alt="Email Icon"/>
 
-<h3>EMAIL</h3>
+### EMAIL
 
 <p>For collaborations & opportunities</p>
 
@@ -255,7 +255,7 @@
 
 <img src="https://img.icons8.com/fluency/96/linkedin.png" width="55" alt="LinkedIn Icon"/>
 
-<h3>LINKEDIN</h3>
+### LINKEDIN
 
 <p>Let's build our network</p>
 
@@ -267,7 +267,7 @@
 </tr>
 </table>
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/💙-LET'S%20GROW%20TOGETHER-4A6FA5?style=for-the-badge" alt="Let's Grow Together"/>
 

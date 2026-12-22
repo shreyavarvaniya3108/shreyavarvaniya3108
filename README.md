@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A1C4FD,50:C2E9FB,100:A1C4FD&height=230&section=header&text=Shreya%20Varvaniya&fontSize=42&fontColor=2D3142&animation=fadeIn&fontAlignY=35&desc=MERN%20Stack%20Developer%20%7C%20Full%20Stack%20Web%20Developer&descAlignY=55&descSize=17" width="100%" alt="Profile Banner"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=23&duration=2500&pause=700&color=4A6FA5&center=true&vCenter=true&width=700&height=55&lines=MERN+Stack+Developer+%F0%9F%92%BB;Building+Modern+Web+Applications;Passionate+About+Full+Stack+Development;Turning+Ideas+Into+Digital+Solutions;Always+Learning+%F0%9F%9A%80" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&duration=2500&pause=700&color=4A6FA5&center=true&vCenter=true&width=700&height=55&lines=MERN+Stack+Developer+%F0%9F%92%BB;Building+Modern+Web+Applications;Passionate+About+Full+Stack+Development;Turning+Ideas+Into+Digital+Solutions;Always+Learning+%F0%9F%9A%80" alt="Typing Animation"/>
 
 <br/>
 
@@ -207,7 +207,7 @@
 
 ### 💙 MY DEVELOPER PHILOSOPHY
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=20&duration=2500&pause=1000&color=4A6FA5&center=true&vCenter=true&width=800&height=65&lines=Dream+Big+%E2%9C%A8;Code+with+Passion+%F0%9F%92%BB;Create+with+Creativity+%F0%9F%8E%A8;Never+Stop+Learning+%F0%9F%9A%80" alt="Developer Philosophy"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=2500&pause=1000&color=4A6FA5&center=true&vCenter=true&width=800&height=65&lines=Dream+Big+%E2%9C%A8;Code+with+Passion+%F0%9F%92%BB;Create+with+Creativity+%F0%9F%8E%A8;Never+Stop+Learning+%F0%9F%9A%80" alt="Developer Philosophy"/>
 
 </div>
 
@@ -217,7 +217,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&duration=2500&pause=1000&color=4A6FA5&center=true&vCenter=true&width=800&height=50&lines=Every+Contribution+Tells+a+Story+%E2%9C%A8;Small+Steps%2C+Big+Dreams+%F0%9F%9A%80;Keep+Coding%2C+Keep+Growing+%F0%9F%92%99;Let+Your+Code+Shine+Like+Stars+%E2%AD%90" alt="Contribution Quotes"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2500&pause=1000&color=4A6FA5&center=true&vCenter=true&width=850&height=55&lines=%E2%9C%A8+Every+Contribution+Tells+a+Story;%E2%AD%90+Keep+Shining%2C+Keep+Coding;%F0%9F%9A%80+Small+Steps%2C+Big+Dreams;%F0%9F%92%99+Code+Today%2C+Inspire+Tomorrow" alt="Animated Star Contribution Quotes"/>
 
 <br/><br/>
 
@@ -233,6 +233,8 @@
 
 <br/><br/>
 
+### 🚀 My Coding Activity
+
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShreyaVarvaniya3108&bg_color=ffffff&color=4A6FA5&line=7B9ACC&point=E8A4B8&area=true&hide_border=true&custom_title=My%20Coding%20Activity" width="100%" alt="GitHub Activity Graph"/>
 
 <br/>
@@ -247,7 +249,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=20&duration=2500&pause=1000&color=4A6FA5&center=true&vCenter=true&width=800&height=65&lines=Have+an+Idea%3F+Let's+Build+It+Together!+%F0%9F%9A%80;Always+Open+to+Learning+%26+Collaboration+%F0%9F%92%99;Let's+Create+Something+Amazing!+%E2%9C%A8" alt="Connect Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=2500&pause=1000&color=4A6FA5&center=true&vCenter=true&width=850&height=65&lines=Have+an+Idea%3F+Let's+Build+It+Together!+%F0%9F%9A%80;Always+Open+to+Learning+%26+Collaboration+%F0%9F%92%99;Let's+Create+Something+Amazing!+%E2%9C%A8" alt="Connect Animation"/>
 
 <br/>
 

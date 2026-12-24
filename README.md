@@ -1,5 +1,5 @@
 
-# 👩‍💻 Hi, I'm Shreya Varvaniya!
+<!-- # 👩‍💻 Hi, I'm Shreya Varvaniya! -->
 
 <div align="center">
 
@@ -22,11 +22,10 @@
 - 👋 Hi, I'm **Shreya Varvaniya**.
 - 👩‍🎓 Student & MERN Stack Developer.
 - 💻 Passionate about Full Stack Web Development.
-- 🌱 Currently learning Backend Development.
+- 🌱 Backend Development.
 - 🎨 Love creating clean and attractive UI/UX.
 - 🚀 Interested in building real-world projects.
 - 🤝 Open to internships and collaborations.
-- ☕ Chai lover — chai over coffee!
 
 <br clear="right"/>
 
